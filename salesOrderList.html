@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Order Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sales Order Management</h1>
+        <p>SAP SD - Sales and Distribution</p>
+    </header>
+
+    <section class="dashboard">
+
+        <div class="card">
+            <h3>Total Orders</h3>
+            <h2 id="totalOrders">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Sales</h3>
+            <h2 id="totalSales">₹0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Pending Orders</h3>
+            <h2 id="pendingOrders">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Delivered Orders</h3>
+            <h2 id="deliveredOrders">0</h2>
+        </div>
+
+    </section>
+
+    <section class="container">
+
+        <h2>Sales Order List</h2>
+
+        <div class="filters">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search Order ID or Customer"
+            >
+
+            <select id="statusFilter">
+                <option value="All">All Status</option>
+                <option value="Pending">Pending</option>
+                <option value="Processing">Processing</option>
+                <option value="Delivered">Delivered</option>
+                <option value="Cancelled">Cancelled</option>
+            </select>
+
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer ID</th>
+                    <th>Customer Name</th>
+                    <th>Order Date</th>
+                    <th>Material</th>
+                    <th>Quantity</th>
+                    <th>Unit Price</th>
+                    <th>Net Amount</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="salesOrderTable">
+            </tbody>
+
+        </table>
+
+        <p id="noRecords" class="no-records"></p>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
