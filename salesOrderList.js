@@ -12,6 +12,7 @@ let aSalesOrders = [
         UnitPrice: 55000,
         Status: "Pending"
     },
+    // Added by Prabhu
     {
         SalesOrder: "SO1002",
         CustomerId: "C1002",
